@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="The Life Of An Entrepreneur – Learn Skills. Build Confidence. Earn Money. A practical skills-based learning ecosystem for real success." />
+    <meta name="theme-color" content="#000000" />
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="The Life Of An Entrepreneur | Learn Skills. Build Confidence. Earn Money." />
+    <meta property="og:description" content="A practical skills-based learning ecosystem. Real skills, real results." />
+    <meta property="og:image" content="/og-image.png" />
+    <title>The Life Of An Entrepreneur | Learn Skills. Build Confidence. Earn Money.</title>
+    <!-- Preload critical font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  </head>
+  <body>
+    <script>
+      (function() {
+        try {
+          var raw = localStorage.getItem('life-of-entrepreneur-storage');
+          if (raw) {
+            var data = JSON.parse(raw);
+            if (data.state && data.state.theme === 'light') {
+              document.documentElement.classList.add('light');
+              document.documentElement.classList.remove('dark');
+            } else {
+              document.documentElement.classList.add('dark');
+              document.documentElement.classList.remove('light');
+            }
+          } else {
+            document.documentElement.classList.add('dark');
+            document.documentElement.classList.remove('light');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+          document.documentElement.classList.remove('light');
+        }
+      })();
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

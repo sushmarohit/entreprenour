@@ -1,0 +1,223 @@
+{
+  "meta": {
+    "title": "The Life Of An Entrepreneur | Learn Skills. Build Confidence. Earn Money.",
+    "description": "A practical skills-based learning ecosystem. Real skills, real results."
+  },
+  "nav": {
+    "logo": "Life Of An Entrepreneur",
+    "problem": "THE PROBLEM",
+    "skills": "SKILLS",
+    "roadmap": "ROADMAP",
+    "pricing": "PRICING",
+    "membership": "MEMBERSHIP",
+    "getStarted": "GET STARTED"
+  },
+  "hero": {
+    "badge": "NEXT GENERATION TRAINING",
+    "headline1": "THE LIFE OF",
+    "headline2": "AN ENTREPRENEUR",
+    "tagline": "Learn Skills. Build Confidence. Earn Money.",
+    "subline1": "A degree alone cannot secure your future anymore.",
+    "subline2": "Real success comes from practical skills, smart guidance, and the right environment.",
+    "ctaPrimary": "UNLOCK YOUR FUTURE NOW",
+    "ctaSecondary": "SEE CURRICULUM"
+  },
+  "problem": {
+    "label": "THE BRUTAL REALITY",
+    "headline1": "WHY MOST PEOPLE",
+    "headline2": "STAY STUCK",
+    "intro": "Traditional education often prepares you for a world that no longer exists. Most students graduate with a certificate but without the actual tools to thrive in the marketplace.",
+    "items": [
+      "They learn theory but not real-world skills",
+      "No mentorship or support system",
+      "Fear of communication & public speaking",
+      "No roadmap for income growth",
+      "Lack of confidence, leadership & direction"
+    ],
+    "solutionTitle": "Life Of An Entrepreneur is designed to change that.",
+    "solutionDesc": "We don't just teach you; we transform you. We provide the ecosystem, the guidance, and the high-income skills required to break the cycle of stagnation.",
+    "quote": "Formal education will make you a living; self-education will make you a fortune."
+  },
+  "skills": {
+    "curriculum": "CURRICULUM",
+    "headline1": "WHAT YOU WILL",
+    "headline2": "MASTER INSIDE",
+    "subline": "Our curriculum is built on one principle: Practicality. We cut the fluff and give you the high-value skills the world pays for.",
+    "items": [
+      "Communication Skills",
+      "Public Speaking",
+      "Leadership Development",
+      "Goal Setting & Execution",
+      "Business Fundamentals",
+      "Financial Awareness",
+      "Sales & Closing Skills",
+      "Marketing Strategies",
+      "High Income Skills",
+      "Human Psychology",
+      "Negotiation",
+      "Networking"
+    ],
+    "andMore": "And Many More Practical Lessons"
+  },
+  "roadmap": {
+    "headline": "Generate Your Success Roadmap",
+    "placeholder": "e.g. Sales, Public Speaking, Marketing, Ads",
+    "generate": "Generate",
+    "title": "YOUR SUCCESS ROADMAP",
+    "generatedBy": "Powered by Life Of An Entrepreneur",
+    "loading": "Generating your roadmap…",
+    "error": "Could not generate. Try again or use: Sales, Public Speaking, Marketing."
+  },
+  "realSkills": {
+    "headline": "REAL SKILLS → REAL RESULTS",
+    "body": "This is not just another course. This is a practical skills-based learning ecosystem to help you grow personally and financially.",
+    "highlight": "practical skills-based learning ecosystem"
+  },
+  "pricing": {
+    "headline1": "CHOOSE YOUR",
+    "headline2": "LEARNING PACK",
+    "subline": "Invest in yourself today. The ROI on skills is infinite.",
+    "starter": "STARTER",
+    "elite": "ELITE",
+    "learnersPack": "Learner's Pack",
+    "mastersPack": "Master's Pack",
+    "mostRecommended": "MOST RECOMMENDED",
+    "offerPrice": "Offer Price",
+    "learnersDesc": "Perfect for beginners who want to start learning high-value skills and build confidence.",
+    "mastersDesc": "Get complete access to all skill modules and advanced growth training.",
+    "learnersFeatures": ["Core Skill Modules", "Confidence Building Exercises", "Community Access", "Course Updates"],
+    "mastersFeatures": ["Full Practical Skill Training", "Advanced Learning Modules", "Deeper Mentorship Access", "Faster Growth Path", "Priority Support", "Mastermind Group Access"],
+    "unlockLearners": "UNLOCK LEARNER'S PACK",
+    "unlockMasters": "UNLOCK MASTER'S PACK"
+  },
+  "monthly": {
+    "badge": "CONTINUOUS GROWTH",
+    "headline1": "MONTHLY ACTIVE",
+    "headline2": "QUALIFICATION",
+    "price": "₹1,999",
+    "perMonth": "/ Month",
+    "desc": "Stay connected with continuous growth, upgrades, and exclusive opportunities that aren't available to the general public.",
+    "cta": "JOIN ACTIVE COMMUNITY",
+    "benefitsTitle": "Your Exclusive Benefits:",
+    "benefits": [
+      "Extra Referral Bonuses",
+      "Personal Mentorship & Guidance",
+      "New Updates & Skill Upgrades",
+      "Meet & Greet with Founder & CEO",
+      "Chance to Become a Trainer",
+      "Live Training & Support System",
+      "Trips & Incentive Opportunities",
+      "Priority Support Access",
+      "Roadmap to Financial Freedom",
+      "Access to Private Exclusive Zone"
+    ],
+    "andMore": "+ Much more added every single month"
+  },
+  "differentiator": {
+    "label": "WHY CHOOSE US",
+    "headline1": "WHAT MAKES THIS",
+    "headline2": "DIFFERENT?",
+    "items": [
+      "Practical learning, not theory",
+      "Community & support system",
+      "Skill-focused for modern income opportunities",
+      "Growth environment with mentorship"
+    ]
+  },
+  "results": {
+    "headline1": "IMAGINE",
+    "headline2": "6 MONTHS",
+    "headline3": "FROM NOW…",
+    "items": [
+      "Speaking confidently in front of people",
+      "Understanding business & money better",
+      "Building multiple skills for higher income",
+      "Becoming a leader instead of a follower"
+    ],
+    "tagline": "Your future changes when your skills change."
+  },
+  "finalCta": {
+    "headline": "FINAL CALL TO ACTION",
+    "subline": "Your growth starts with one decision.",
+    "benefits": [
+      "Unlock your learning pack today",
+      "Start learning real-life skills",
+      "Build your path to financial freedom"
+    ],
+    "cta": "JOIN THE LIFE OF AN ENTREPRENEUR NOW"
+  },
+  "footer": {
+    "tagline": "We provide the tools, mentorship, and ecosystem needed for modern success. Empowering the next generation of leaders.",
+    "quickLinks": "QUICK LINKS",
+    "policies": "POLICIES",
+    "follow": "FOLLOW SUCCESS",
+    "links": {
+      "problem": "The Problem",
+      "skills": "Skills Mastery",
+      "pricing": "Pricing Packs",
+      "membership": "Membership",
+      "privacy": "Privacy Policy",
+      "terms": "Terms & Conditions",
+      "refund": "Refund Policy"
+    },
+    "copyright": "© Life Of An Entrepreneur. All rights reserved."
+  },
+  "payment": {
+    "success": "Payment successful! Welcome to the program.",
+    "failed": "Payment failed. Please try again.",
+    "close": "Close"
+  },
+  "common": {
+    "scrollToTop": "Scroll to top"
+  },
+  "legal": {
+    "backToHome": "Back to Home",
+    "lastUpdated": "Last updated",
+    "privacy": {
+      "title": "Privacy Policy",
+      "updated": "February 2025",
+      "section1Title": "Introduction",
+      "section1Content": "Life Of An Entrepreneur (“we”, “our”, or “us”) is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our website, purchase learning packs or subscriptions, or interact with our services.",
+      "section2Title": "Information We Collect",
+      "section2Content": "We may collect information you provide directly (name, email, phone, payment details via our payment processor), information from your use of our services (device, IP, browsing behaviour), and cookies or similar technologies for site functionality and analytics.",
+      "section3Title": "How We Use Your Information",
+      "section3Content": "We use your information to deliver and improve our programs, process payments, communicate with you about your account and updates, send marketing (with your consent), ensure security and fraud prevention, and comply with legal obligations.",
+      "section4Title": "Sharing and Disclosure",
+      "section4Content": "We may share information with payment processors (e.g. Razorpay) for transactions, service providers who assist our operations, and authorities when required by law. We do not sell your personal data.",
+      "section5Title": "Data Security and Retention",
+      "section5Content": "We implement appropriate technical and organisational measures to protect your data. We retain your information for as long as necessary to provide our services and as required by law.",
+      "section6Title": "Your Rights and Contact",
+      "section6Content": "You may request access, correction, or deletion of your personal data, or withdraw consent where applicable. For any privacy-related requests or questions, contact us at the email or address provided on our website."
+    },
+    "terms": {
+      "title": "Terms and Conditions",
+      "updated": "February 2025",
+      "section1Title": "Acceptance of Terms",
+      "section1Content": "By accessing or using the Life Of An Entrepreneur website and services, you agree to be bound by these Terms and Conditions. If you do not agree, please do not use our services.",
+      "section2Title": "Services and Eligibility",
+      "section2Content": "We provide skills-based learning programs, including learning packs and monthly subscription (Monthly Active Qualification). You must be at least 18 years old and capable of entering a binding contract to purchase or subscribe.",
+      "section3Title": "Payments and Pricing",
+      "section3Content": "Prices are in INR and as displayed at the time of purchase. Payment is processed through our payment partner (Razorpay). You are responsible for any taxes applicable in your jurisdiction. Subscription fees recur until cancelled.",
+      "section4Title": "Access and Use",
+      "section4Content": "Access to purchased content is granted per the pack or subscription terms. You may not share account credentials, resell, or redistribute our content. We reserve the right to suspend or terminate access for breach of these terms.",
+      "section5Title": "Intellectual Property",
+      "section5Content": "All content, materials, and branding on our platform are owned by Life Of An Entrepreneur or our licensors. You may not copy, modify, or use them for commercial purposes without our written permission.",
+      "section6Title": "Limitation of Liability and Contact",
+      "section6Content": "Our services are provided “as is”. We are not liable for indirect, incidental, or consequential damages. Refunds are governed by our Refund Policy. For questions about these terms, contact us via the details on our website."
+    },
+    "refund": {
+      "title": "Refund Policy",
+      "updated": "February 2025",
+      "section1Title": "Overview",
+      "section1Content": "Life Of An Entrepreneur aims to deliver high-value learning. This Refund Policy explains when and how you may request a refund for learning packs or subscription payments.",
+      "section2Title": "Learning Packs (One-time Purchase)",
+      "section2Content": "If you are not satisfied with your purchase, you may request a refund within 7 days of the purchase date, provided you have not accessed a significant portion of the content (as determined by us). Refund requests must be sent to our support email with your order details.",
+      "section3Title": "Monthly Subscription",
+      "section3Content": "Subscription fees are generally non-refundable once the billing period has started. If you cancel, you will retain access until the end of the current billing period. Exceptions may be considered on a case-by-case basis for technical or service failures.",
+      "section4Title": "Processing Refunds",
+      "section4Content": "Approved refunds will be processed to the original payment method within 7–14 business days. The exact time may depend on your bank or payment provider.",
+      "section5Title": "Contact",
+      "section5Content": "For refund requests or questions, please contact us using the email or contact form provided on our website. Include your name, order ID or transaction reference, and reason for the request."
+    }
+  }
+}
